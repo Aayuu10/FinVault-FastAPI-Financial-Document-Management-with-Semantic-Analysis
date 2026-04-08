@@ -251,4 +251,4 @@ MIT License — free to use, modify, and distribute.
 
 **Aayush Koli**  
 Data Scientist & AI/ML Engineer  
-[GitHub](https://github.com/Aayuu10) · [LinkedIn](https://linkedin.com/in/your-profile)
+[GitHub](https://github.com/Aayuu10) · [LinkedIn](https://www.linkedin.com/in/aayush-koli/)
