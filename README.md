@@ -74,7 +74,7 @@ finvault/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/finvault.git](https://github.com/Aayuu10/FinVault-FastAPI-Financial-Document-Management-with-Semantic-Analysis.git)
+git clone https://github.com/Aayuu10/FinVault-FastAPI-Financial-Document-Management-with-Semantic-Analysis.git
 cd finvault
 ```
 
